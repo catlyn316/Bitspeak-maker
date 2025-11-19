@@ -1,0 +1,5 @@
+{
+  "name": "Copy of BitSpeak - 8位元角色語音合成器",
+  "description": "復古風格的聲音合成器，專注於使用手動控制和 Gemini AI 生成 8 位元角色對話音效（嗶嗶聲）。",
+  "requestFramePermissions": []
+}
